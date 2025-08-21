@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>school website</title>
+    <style>
+ body{
+              background-color:rgb(129, 194, 7);
+            padding: 0;
+            margin: 0;
+            color: black;
+
+
+        }
+         .header{
+            height: 70px;
+            width: 100%;
+            background-color:black;
+        
+            
+        margin-top: 0;
+        align-items: center;
+        position: fixed;
+        position: sticky;
+        
+        
+        
+            
+        }
+        .header h2{
+             padding-top: 0;
+            padding-right: 60px;
+            color: white;
+            padding: 20px;
+            position: fixed;
+            margin-top: 0;
+            font-size: 2rem;
+            justify-content: flex-start;
+
+        }
+       
+        .nav{
+            color: white;
+            padding: 20px;;
+            padding-left: 808px;
+            display: flex end;
+            top: 0;
+            right: 0;
+            position: fixed;
+
+        
+            
+        }
+        .nav a{
+           max-width: 100px;
+           padding-left: 40px;
+           align-items: flex-end;
+           color: white;
+           text-decoration: none;
+           
+
+           
+
+        }
+        .nav a:hover{
+            color: brown;
+        }
+        
+        
+        footer{
+        display: flex;
+        justify-content: space-around;
+        background-color: #f2f2f2;
+        padding: 40px 20px;
+        flex-wrap: wrap;
+    }   
+    .footer-column{
+        flex: 1;
+        min-width: 180px;
+        margin: 10px;
+    }
+    .footer-column h3{
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+    .footer-column ul{
+        list-style: none;
+        padding: 0;
+    }.footer-column  ul li{
+        margin-bottom: 10px;
+
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: #333;
+        font-size: 14px;
+    }
+    .footer-column ul li a :hover{
+        color:red;
+    }
+    .button{
+        border-radius: 2px;
+        background-color:burlywood;
+        border-radius: 2px;
+    }
+    
+        .button:hover{
+            background-color: red;
+            
+            
+        }
+         .button:hover::after{
+            transition: 0.5s;
+            transform: none;
+         }
+        .btn{
+    
+            padding-left: 30px;
+            padding-bottom: 30px;
+            border-radius: 2px;
+        
+            color: white;
+            text-align: center;
+            float: right;
+            margin-top: 20px;
+
+
+
+        }
+        
+       
+    
+    </style>
+</head>
+<body>
+    <header class="header">
+
+         <h2> school  website </h2>
+          <nav class="nav">
+        <a href="/home.html">Home</a> 
+         <a href="/about.html">About</a>
+            <a href="/register.html">Register</a>
+            <a href="/contact.html">Contact</a>
+
+    </nav>
+    </header>
+
+    <div style="margin-left: 20px; text-align:center; font-weight: bold;">
+        <h1 style="margin-top: 50px;">Contact Us</h1>
+        <label for="">Your Name:</label> <br>
+        <input type="text" size="20"><br><br> <br>
+        <label for="">Your e-mail:</label><br>
+        <input type="text" size="20"><br><br> <br>
+        <label for="">Your Massage:</label> <br>
+        <input type="text" style="width: 400px; height: 200px;" > <br> <br> <br>
+        <a href="#" class=" button">submit</a>
+
+
+
+
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-column">
+            <h3>services</h3>
+            <ul>
+                <li><a href="#">services</a></li>
+                <li><a href="#">cum sotics</a></li>
+                 <li><a href="#">nula consequat</a></li>
+                  <li><a href="#">schools</a></li>
+                   <li><a href="#">about</a></li>
+            </ul>
+        </div>
+<div class="footer-column">
+    <h3>website</h3>
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Gallerry</a></li>
+        <li><a href="">Login</a></li>
+        <li><a href="">Registration</a></li>
+    </ul>
+</div>
+<div class="footer-column">
+    <h3>About</h3>
+    <ul>
+        <li><a href="">best school</a></li>
+        <li><a href="">feautures</a></li>
+        <li><a href="">pricing</a></li>
+        <li><a href="">place</a></li>
+        <li><a href="">new</a></li>
+    </ul>
+</div>
+<div class="footer-column">
+    <h3>section</h3>
+    <ul>
+        <li><a href="">home</a></li>
+        <li><a href="">feautures </a></li>
+        <li><a href="">pricing</a></li>
+        <li><a href="">FAQs</a></li>
+        <li><a href="">about</a></li>
+    </ul>
+</div> 
+<div class="footer-column">
+    <h3>contact</h3>
+    <ul>
+        <li><a href="">mail</a></li>
+         <li><a href="">massage</a></li>
+          <li><a href="">twit</a></li>
+           <li><a href="">information</a></li>
+            <li><a href="">about</a></li>
+
+    </ul>
+</div>
+    </footer>
+</body>
+</html>
